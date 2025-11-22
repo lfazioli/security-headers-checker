@@ -1,7 +1,9 @@
-Security Headers Checker (basic)
+# Security Headers Checker (basic)
 
 CI ↗
+
 License ↗
+
 Version ↗
 
 A small, straightforward CLI that fetches a website’s HTTP response headers and highlights missing or weak security headers. It focuses on the essentials (CSP, HSTS, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, COOP/CORP/COEP) with simple, readable output.
