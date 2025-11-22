@@ -1,0 +1,65 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache/bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Build & distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs & temp files
+*.log
+*.tmp
+*.temp
+tmp/
+.cache/
+.coverage
+.pytest_cache/
+.cache/
+.mypy_cache/
+.tox/
+.hypothesis/
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# IDE/editor files
+# VS Code
+.vscode/
+# PyCharm/IntelliJ
+.idea/
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Docker
+docker-compose.override.yml
+
+# GitHub Actions runners/cache
+# (se usi actions/setup-python con cache)
+pip-log.txt
+
+# Project-specific artifacts (adjust as needed)
+reports/
+output/
+data/
