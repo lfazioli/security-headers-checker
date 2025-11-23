@@ -1,5 +1,4 @@
 # security_headers_checker.py
-# Controlla gli header di sicurezza di un sito e suggerisce correzioni.
 
 import sys
 import json
