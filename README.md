@@ -170,6 +170,9 @@ git commit -m "chore(release): 0.1.0"
 git tag v0.1.0
 git push && git push --tags
 ```
+## Demo
+
+[![Guarda la demo su YouTube](https://img.youtube.com/vi/HXNa_gLr_H0/hqdefault.jpg)](https://www.youtube.com/watch?v=HXNa_gLr_H0)
 
 ## Roadmap
 See [ROADMAP.md](ROADMAP.md) for upcoming features (cookie checks, report files, remediation templates, CI enhancements).
